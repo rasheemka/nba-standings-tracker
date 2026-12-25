@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "last_updated": "2026-12-24T13:08:57",
+  "last_updated": "2026-12-25T05:05:56",
   "team_stats": {
     "Milwaukee Bucks": {
       "games_played": 32,
@@ -2411,159 +2411,59 @@
       }
     ]
   },
-  "todays_games": [],
-  "yesterdays_games": [
-    {
-      "visitor": "Detroit Pistons",
-      "home": "Atlanta Hawks",
-      "visitor_score": 102,
-      "home_score": 129,
-      "time": "Final",
-      "visitor_friend": "Adam",
-      "home_friend": "Nick",
-      "is_final": true
-    },
-    {
-      "visitor": "Charlotte Hornets",
-      "home": "Orlando Magic",
-      "visitor_score": 129,
-      "home_score": 114,
-      "time": "Final",
-      "visitor_friend": "Andy",
-      "home_friend": "Chris",
-      "is_final": true
-    },
-    {
-      "visitor": "Cleveland Cavaliers",
-      "home": "Washington Wizards",
-      "visitor_score": 125,
-      "home_score": 112,
-      "time": "Final",
-      "visitor_friend": "Duke",
-      "home_friend": "Adam",
-      "is_final": true
-    },
-    {
-      "visitor": "Portland Trail Blazers",
-      "home": "Boston Celtics",
-      "visitor_score": 104,
-      "home_score": 107,
-      "time": "Final/OT",
-      "visitor_friend": "Duke",
-      "home_friend": "Duke",
-      "is_final": true
-    },
+  "todays_games": [
     {
       "visitor": "San Antonio Spurs",
-      "home": "Brooklyn Nets",
-      "visitor_score": 94,
-      "home_score": 90,
-      "time": "Final",
-      "visitor_friend": "Andy",
-      "home_friend": "Undrafted",
-      "is_final": true
-    },
-    {
-      "visitor": "Chicago Bulls",
-      "home": "Miami Heat",
-      "visitor_score": 143,
-      "home_score": 110,
-      "time": "Final",
-      "visitor_friend": "JJ",
-      "home_friend": "Chris",
-      "is_final": true
-    },
-    {
-      "visitor": "Utah Jazz",
       "home": "New York Knicks",
-      "visitor_score": 127,
-      "home_score": 114,
-      "time": "Final",
-      "visitor_friend": "Nate",
+      "visitor_score": null,
+      "home_score": null,
+      "time": "12/25 - 12:00 PM EST",
+      "visitor_friend": "Andy",
       "home_friend": "Chris",
-      "is_final": true
+      "is_final": false
     },
     {
-      "visitor": "Houston Rockets",
-      "home": "Philadelphia 76ers",
-      "visitor_score": 124,
-      "home_score": 97,
-      "time": "Final",
-      "visitor_friend": "Nate",
-      "home_friend": "Nate",
-      "is_final": true
-    },
-    {
-      "visitor": "Toronto Raptors",
-      "home": "Memphis Grizzlies",
-      "visitor_score": 104,
-      "home_score": 141,
-      "time": "Final",
-      "visitor_friend": "JJ",
+      "visitor": "Miami Heat",
+      "home": "Boston Celtics",
+      "visitor_score": null,
+      "home_score": null,
+      "time": "12/25 - 2:30 PM EST",
+      "visitor_friend": "Chris",
       "home_friend": "Duke",
-      "is_final": true
+      "is_final": false
     },
     {
-      "visitor": "Minnesota Timberwolves",
-      "home": "Milwaukee Bucks",
-      "visitor_score": 104,
-      "home_score": 96,
-      "time": "Final",
-      "visitor_friend": "JJ",
-      "home_friend": "Nick",
-      "is_final": true
+      "visitor": "Philadelphia 76ers",
+      "home": "Los Angeles Lakers",
+      "visitor_score": null,
+      "home_score": null,
+      "time": "12/25 - 5:00 PM EST",
+      "visitor_friend": "Nate",
+      "home_friend": "Andy",
+      "is_final": false
     },
     {
       "visitor": "Oklahoma City Thunder",
-      "home": "New Orleans Pelicans",
-      "visitor_score": 108,
-      "home_score": 98,
-      "time": "Final",
-      "visitor_friend": "Nick",
-      "home_friend": "Chris",
-      "is_final": true
-    },
-    {
-      "visitor": "Indiana Pacers",
-      "home": "Phoenix Suns",
-      "visitor_score": 111,
-      "home_score": 82,
-      "time": "Final",
+      "home": "Minnesota Timberwolves",
+      "visitor_score": null,
+      "home_score": null,
+      "time": "12/25 - 8:00 PM EST",
       "visitor_friend": "Nick",
       "home_friend": "JJ",
-      "is_final": true
+      "is_final": false
     },
     {
       "visitor": "Denver Nuggets",
-      "home": "Los Angeles Lakers",
-      "visitor_score": 132,
-      "home_score": 110,
-      "time": "Final",
+      "home": "Golden State Warriors",
+      "visitor_score": null,
+      "home_score": null,
+      "time": "12/25 - 10:30 PM EST",
       "visitor_friend": "Adam",
-      "home_friend": "Andy",
-      "is_final": true
-    },
-    {
-      "visitor": "Dallas Mavericks",
-      "home": "Sacramento Kings",
-      "visitor_score": 117,
-      "home_score": 111,
-      "time": "Final",
-      "visitor_friend": "Adam",
-      "home_friend": "Undrafted",
-      "is_final": true
-    },
-    {
-      "visitor": "Golden State Warriors",
-      "home": "LA Clippers",
-      "visitor_score": 109,
-      "home_score": 114,
-      "time": "Final",
-      "visitor_friend": "Nate",
-      "home_friend": "Andy",
-      "is_final": true
+      "home_friend": "Nate",
+      "is_final": false
     }
   ],
+  "yesterdays_games": [],
   "team_records": {
     "Detroit Pistons": {
       "wins": 17,
