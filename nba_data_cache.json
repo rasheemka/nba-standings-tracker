@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "last_updated": "2026-12-26T13:07:57",
+  "last_updated": "2026-12-27T05:05:10",
   "team_stats": {
     "Milwaukee Bucks": {
       "games_played": 32,
@@ -12,58 +12,49 @@
       "total_pts_allowed": 3836.0
     },
     "Washington Wizards": {
-      "games_played": 31,
-      "wins": 11,
+      "games_played": 32,
+      "wins": 12,
       "losses": 20,
-      "win_pct": 0.3548387,
-      "total_pts_scored": 3376.0,
-      "total_plus_minus": -191.0,
-      "total_pts_allowed": 3567.0
-    },
-    "Brooklyn Nets": {
-      "games_played": 30,
-      "wins": 11,
-      "losses": 19,
-      "win_pct": 0.36666667,
-      "total_pts_scored": 3295.0,
-      "total_plus_minus": -130.0,
-      "total_pts_allowed": 3425.0
-    },
-    "Charlotte Hornets": {
-      "games_played": 29,
-      "wins": 11,
-      "losses": 18,
-      "win_pct": 0.37931034,
-      "total_pts_scored": 3039.0,
-      "total_plus_minus": -112.0,
-      "total_pts_allowed": 3151.0
+      "win_pct": 0.375,
+      "total_pts_scored": 3499.0,
+      "total_plus_minus": -181.0,
+      "total_pts_allowed": 3680.0
     },
     "Toronto Raptors": {
+      "games_played": 31,
+      "wins": 12,
+      "losses": 19,
+      "win_pct": 0.38709676,
+      "total_pts_scored": 3423.0,
+      "total_plus_minus": -43.0,
+      "total_pts_allowed": 3466.0
+    },
+    "Brooklyn Nets": {
+      "games_played": 31,
+      "wins": 12,
+      "losses": 19,
+      "win_pct": 0.38709676,
+      "total_pts_scored": 3408.0,
+      "total_plus_minus": -127.0,
+      "total_pts_allowed": 3535.0
+    },
+    "Charlotte Hornets": {
       "games_played": 30,
       "wins": 12,
       "losses": 18,
       "win_pct": 0.4,
-      "total_pts_scored": 3339.0,
-      "total_plus_minus": -33.0,
-      "total_pts_allowed": 3372.0
+      "total_pts_scored": 3150.0,
+      "total_plus_minus": -108.0,
+      "total_pts_allowed": 3258.0
     },
     "Chicago Bulls": {
-      "games_played": 30,
+      "games_played": 31,
       "wins": 13,
-      "losses": 17,
-      "win_pct": 0.43333334,
-      "total_pts_scored": 3476.0,
-      "total_plus_minus": -90.0,
-      "total_pts_allowed": 3566.0
-    },
-    "Indiana Pacers": {
-      "games_played": 30,
-      "wins": 13,
-      "losses": 17,
-      "win_pct": 0.43333334,
-      "total_pts_scored": 3413.0,
-      "total_plus_minus": 32.0,
-      "total_pts_allowed": 3381.0
+      "losses": 18,
+      "win_pct": 0.41935483,
+      "total_pts_scored": 3582.0,
+      "total_plus_minus": -99.0,
+      "total_pts_allowed": 3681.0
     },
     "Cleveland Cavaliers": {
       "games_played": 31,
@@ -73,6 +64,15 @@
       "total_pts_scored": 3575.0,
       "total_plus_minus": -47.0,
       "total_pts_allowed": 3622.0
+    },
+    "Indiana Pacers": {
+      "games_played": 31,
+      "wins": 14,
+      "losses": 17,
+      "win_pct": 0.4516129,
+      "total_pts_scored": 3531.0,
+      "total_plus_minus": 36.0,
+      "total_pts_allowed": 3495.0
     },
     "New York Knicks": {
       "games_played": 31,
@@ -84,31 +84,31 @@
       "total_pts_allowed": 3311.0
     },
     "Orlando Magic": {
-      "games_played": 29,
-      "wins": 15,
+      "games_played": 30,
+      "wins": 16,
       "losses": 14,
-      "win_pct": 0.51724136,
-      "total_pts_scored": 3178.0,
-      "total_plus_minus": 10.0,
-      "total_pts_allowed": 3168.0
+      "win_pct": 0.53333336,
+      "total_pts_scored": 3272.0,
+      "total_plus_minus": 20.0,
+      "total_pts_allowed": 3252.0
     },
     "Detroit Pistons": {
-      "games_played": 30,
-      "wins": 17,
+      "games_played": 31,
+      "wins": 18,
       "losses": 13,
-      "win_pct": 0.56666666,
-      "total_pts_scored": 3338.0,
-      "total_plus_minus": 88.0,
-      "total_pts_allowed": 3250.0
+      "win_pct": 0.58064514,
+      "total_pts_scored": 3453.0,
+      "total_plus_minus": 97.0,
+      "total_pts_allowed": 3356.0
     },
     "Atlanta Hawks": {
-      "games_played": 29,
+      "games_played": 30,
       "wins": 18,
-      "losses": 11,
-      "win_pct": 0.62068963,
-      "total_pts_scored": 3313.0,
-      "total_plus_minus": 81.0,
-      "total_pts_allowed": 3232.0
+      "losses": 12,
+      "win_pct": 0.6,
+      "total_pts_scored": 3420.0,
+      "total_plus_minus": 77.0,
+      "total_pts_allowed": 3343.0
     },
     "Philadelphia 76ers": {
       "games_played": 31,
@@ -147,31 +147,31 @@
       "total_pts_allowed": 3443.0
     },
     "LA Clippers": {
-      "games_played": 29,
+      "games_played": 30,
       "wins": 6,
-      "losses": 23,
-      "win_pct": 0.20689656,
-      "total_pts_scored": 3142.0,
-      "total_plus_minus": -217.0,
-      "total_pts_allowed": 3359.0
+      "losses": 24,
+      "win_pct": 0.2,
+      "total_pts_scored": 3242.0,
+      "total_plus_minus": -239.0,
+      "total_pts_allowed": 3481.0
     },
     "New Orleans Pelicans": {
+      "games_played": 33,
+      "wins": 8,
+      "losses": 25,
+      "win_pct": 0.24242425,
+      "total_pts_scored": 3705.0,
+      "total_plus_minus": -204.0,
+      "total_pts_allowed": 3909.0
+    },
+    "Utah Jazz": {
       "games_played": 32,
       "wins": 8,
       "losses": 24,
       "win_pct": 0.25,
-      "total_pts_scored": 3595.0,
-      "total_plus_minus": -201.0,
-      "total_pts_allowed": 3796.0
-    },
-    "Utah Jazz": {
-      "games_played": 31,
-      "wins": 8,
-      "losses": 23,
-      "win_pct": 0.2580645,
-      "total_pts_scored": 3452.0,
-      "total_plus_minus": -185.0,
-      "total_pts_allowed": 3637.0
+      "total_pts_scored": 3566.0,
+      "total_plus_minus": -189.0,
+      "total_pts_allowed": 3755.0
     },
     "Golden State Warriors": {
       "games_played": 31,
@@ -183,13 +183,22 @@
       "total_pts_allowed": 3528.0
     },
     "Phoenix Suns": {
-      "games_played": 30,
+      "games_played": 31,
       "wins": 15,
-      "losses": 15,
-      "win_pct": 0.5,
-      "total_pts_scored": 3361.0,
-      "total_plus_minus": -47.0,
-      "total_pts_allowed": 3408.0
+      "losses": 16,
+      "win_pct": 0.48387095,
+      "total_pts_scored": 3470.0,
+      "total_plus_minus": -55.0,
+      "total_pts_allowed": 3525.0
+    },
+    "Portland Trail Blazers": {
+      "games_played": 31,
+      "wins": 17,
+      "losses": 14,
+      "win_pct": 0.5483871,
+      "total_pts_scored": 3499.0,
+      "total_plus_minus": 65.0,
+      "total_pts_allowed": 3434.0
     },
     "Oklahoma City Thunder": {
       "games_played": 31,
@@ -199,15 +208,6 @@
       "total_pts_scored": 3511.0,
       "total_plus_minus": 79.0,
       "total_pts_allowed": 3432.0
-    },
-    "Portland Trail Blazers": {
-      "games_played": 30,
-      "wins": 17,
-      "losses": 13,
-      "win_pct": 0.56666666,
-      "total_pts_scored": 3386.0,
-      "total_plus_minus": 75.0,
-      "total_pts_allowed": 3311.0
     },
     "Denver Nuggets": {
       "games_played": 29,
@@ -219,13 +219,13 @@
       "total_pts_allowed": 3324.0
     },
     "Dallas Mavericks": {
-      "games_played": 29,
-      "wins": 18,
+      "games_played": 30,
+      "wins": 19,
       "losses": 11,
-      "win_pct": 0.62068963,
-      "total_pts_scored": 3316.0,
-      "total_plus_minus": 72.0,
-      "total_pts_allowed": 3244.0
+      "win_pct": 0.6333333,
+      "total_pts_scored": 3433.0,
+      "total_plus_minus": 80.0,
+      "total_pts_allowed": 3353.0
     },
     "Minnesota Timberwolves": {
       "games_played": 32,
@@ -237,13 +237,13 @@
       "total_pts_allowed": 3476.0
     },
     "Memphis Grizzlies": {
-      "games_played": 32,
-      "wins": 21,
+      "games_played": 33,
+      "wins": 22,
       "losses": 11,
-      "win_pct": 0.65625,
-      "total_pts_scored": 3696.0,
-      "total_plus_minus": 216.0,
-      "total_pts_allowed": 3480.0
+      "win_pct": 0.6666667,
+      "total_pts_scored": 3818.0,
+      "total_plus_minus": 238.0,
+      "total_pts_allowed": 3580.0
     },
     "Houston Rockets": {
       "games_played": 30,
@@ -275,13 +275,13 @@
   },
   "friend_totals": {
     "Nick": {
-      "total_wins": 53,
-      "total_losses": 69,
-      "total_games": 122,
-      "win_pct": 0.4344262295081967,
-      "point_diff_per_game": -1.2295081967213115,
-      "games_remaining": 206,
-      "max_possible_win_pct": 0.7896341463414634,
+      "total_wins": 54,
+      "total_losses": 70,
+      "total_games": 124,
+      "win_pct": 0.43548387096774194,
+      "point_diff_per_game": -1.2096774193548387,
+      "games_remaining": 204,
+      "max_possible_win_pct": 0.7865853658536586,
       "teams": [
         "Oklahoma City Thunder",
         "Indiana Pacers",
@@ -292,13 +292,13 @@
       "h2h_remaining": 9
     },
     "Andy": {
-      "total_wins": 67,
-      "total_losses": 55,
-      "total_games": 122,
-      "win_pct": 0.5491803278688525,
-      "point_diff_per_game": 0.9016393442622951,
-      "games_remaining": 206,
-      "max_possible_win_pct": 0.8323170731707317,
+      "total_wins": 68,
+      "total_losses": 56,
+      "total_games": 124,
+      "win_pct": 0.5483870967741935,
+      "point_diff_per_game": 0.7419354838709677,
+      "games_remaining": 204,
+      "max_possible_win_pct": 0.8292682926829268,
       "teams": [
         "San Antonio Spurs",
         "Los Angeles Lakers",
@@ -309,13 +309,13 @@
       "h2h_remaining": 9
     },
     "Chris": {
-      "total_wins": 58,
-      "total_losses": 65,
-      "total_games": 123,
-      "win_pct": 0.4715447154471545,
-      "point_diff_per_game": -1.048780487804878,
-      "games_remaining": 205,
-      "max_possible_win_pct": 0.801829268292683,
+      "total_wins": 59,
+      "total_losses": 66,
+      "total_games": 125,
+      "win_pct": 0.472,
+      "point_diff_per_game": -0.976,
+      "games_remaining": 203,
+      "max_possible_win_pct": 0.7987804878048781,
       "teams": [
         "New York Knicks",
         "Miami Heat",
@@ -326,13 +326,13 @@
       "h2h_remaining": 12
     },
     "Duke": {
-      "total_wins": 75,
-      "total_losses": 49,
-      "total_games": 124,
-      "win_pct": 0.6048387096774194,
-      "point_diff_per_game": 4.540322580645161,
-      "games_remaining": 204,
-      "max_possible_win_pct": 0.850609756097561,
+      "total_wins": 76,
+      "total_losses": 50,
+      "total_games": 126,
+      "win_pct": 0.6031746031746031,
+      "point_diff_per_game": 4.563492063492063,
+      "games_remaining": 202,
+      "max_possible_win_pct": 0.8475609756097561,
       "teams": [
         "Boston Celtics",
         "Cleveland Cavaliers",
@@ -343,12 +343,12 @@
       "h2h_remaining": 11
     },
     "Adam": {
-      "total_wins": 63,
+      "total_wins": 66,
       "total_losses": 56,
-      "total_games": 119,
-      "win_pct": 0.5294117647058824,
-      "point_diff_per_game": 0.10084033613445378,
-      "games_remaining": 209,
+      "total_games": 122,
+      "win_pct": 0.5409836065573771,
+      "point_diff_per_game": 0.319672131147541,
+      "games_remaining": 206,
       "max_possible_win_pct": 0.8292682926829268,
       "teams": [
         "Detroit Pistons",
@@ -361,12 +361,12 @@
     },
     "Nate": {
       "total_wins": 65,
-      "total_losses": 58,
-      "total_games": 123,
-      "win_pct": 0.5284552845528455,
-      "point_diff_per_game": 0.21951219512195122,
-      "games_remaining": 205,
-      "max_possible_win_pct": 0.823170731707317,
+      "total_losses": 59,
+      "total_games": 124,
+      "win_pct": 0.5241935483870968,
+      "point_diff_per_game": 0.18548387096774194,
+      "games_remaining": 204,
+      "max_possible_win_pct": 0.8201219512195121,
       "teams": [
         "Philadelphia 76ers",
         "Houston Rockets",
@@ -378,12 +378,12 @@
     },
     "JJ": {
       "total_wins": 61,
-      "total_losses": 61,
-      "total_games": 122,
-      "win_pct": 0.5,
-      "point_diff_per_game": 0.3524590163934426,
-      "games_remaining": 206,
-      "max_possible_win_pct": 0.8140243902439024,
+      "total_losses": 64,
+      "total_games": 125,
+      "win_pct": 0.488,
+      "point_diff_per_game": 0.128,
+      "games_remaining": 203,
+      "max_possible_win_pct": 0.8048780487804879,
       "teams": [
         "Minnesota Timberwolves",
         "Toronto Raptors",
@@ -394,12 +394,12 @@
       "h2h_remaining": 10
     },
     "Undrafted": {
-      "total_wins": 15,
+      "total_wins": 16,
       "total_losses": 44,
-      "total_games": 59,
-      "win_pct": 0.2542372881355932,
-      "point_diff_per_game": -8.067796610169491,
-      "games_remaining": 105,
+      "total_games": 60,
+      "win_pct": 0.26666666666666666,
+      "point_diff_per_game": -7.883333333333334,
+      "games_remaining": 104,
       "max_possible_win_pct": 0.7317073170731707,
       "teams": [
         "Brooklyn Nets",
@@ -662,6 +662,10 @@
       {
         "date": "2026-12-25",
         "win_pct": 43.44262295081967
+      },
+      {
+        "date": "2026-12-26",
+        "win_pct": 43.54838709677419
       }
     ],
     "Andy": [
@@ -916,6 +920,10 @@
       {
         "date": "2026-12-25",
         "win_pct": 54.47154471544715
+      },
+      {
+        "date": "2026-12-26",
+        "win_pct": 54.400000000000006
       }
     ],
     "Chris": [
@@ -1170,6 +1178,10 @@
       {
         "date": "2026-12-25",
         "win_pct": 47.15447154471545
+      },
+      {
+        "date": "2026-12-26",
+        "win_pct": 47.199999999999996
       }
     ],
     "Duke": [
@@ -1424,6 +1436,10 @@
       {
         "date": "2026-12-25",
         "win_pct": 60.8
+      },
+      {
+        "date": "2026-12-26",
+        "win_pct": 60.629921259842526
       }
     ],
     "Adam": [
@@ -1678,6 +1694,10 @@
       {
         "date": "2026-12-25",
         "win_pct": 52.94117647058824
+      },
+      {
+        "date": "2026-12-26",
+        "win_pct": 54.09836065573771
       }
     ],
     "Nate": [
@@ -1932,6 +1952,10 @@
       {
         "date": "2026-12-25",
         "win_pct": 52.84552845528455
+      },
+      {
+        "date": "2026-12-26",
+        "win_pct": 52.41935483870967
       }
     ],
     "JJ": [
@@ -2186,6 +2210,10 @@
       {
         "date": "2026-12-25",
         "win_pct": 50.0
+      },
+      {
+        "date": "2026-12-26",
+        "win_pct": 48.8
       }
     ],
     "Undrafted": [
@@ -2440,86 +2468,130 @@
       {
         "date": "2026-12-25",
         "win_pct": 25.423728813559322
+      },
+      {
+        "date": "2026-12-26",
+        "win_pct": 26.666666666666668
       }
     ]
   },
   "todays_games": [
     {
-      "visitor": "Portland Trail Blazers",
-      "home": "Washington Wizards",
+      "visitor": "Oklahoma City Thunder",
+      "home": "Houston Rockets",
       "visitor_score": null,
       "home_score": null,
-      "time": "12/26 - 1:00 PM EST",
-      "visitor_friend": "Duke",
-      "home_friend": "Adam",
-      "is_final": false
-    },
-    {
-      "visitor": "Charlotte Hornets",
-      "home": "Atlanta Hawks",
-      "visitor_score": null,
-      "home_score": null,
-      "time": "12/26 - 3:30 PM EST",
-      "visitor_friend": "Andy",
-      "home_friend": "Nick",
-      "is_final": false
-    },
-    {
-      "visitor": "Indiana Pacers",
-      "home": "Utah Jazz",
-      "visitor_score": null,
-      "home_score": null,
-      "time": "12/26 - 5:00 PM EST",
+      "time": "12/27 - 3:30 PM EST",
       "visitor_friend": "Nick",
       "home_friend": "Nate",
       "is_final": false
     },
     {
-      "visitor": "New Orleans Pelicans",
-      "home": "Brooklyn Nets",
+      "visitor": "Washington Wizards",
+      "home": "Cleveland Cavaliers",
       "visitor_score": null,
       "home_score": null,
-      "time": "12/26 - 6:00 PM EST",
-      "visitor_friend": "Chris",
-      "home_friend": "Undrafted",
+      "time": "12/27 - 6:00 PM EST",
+      "visitor_friend": "Adam",
+      "home_friend": "Duke",
       "is_final": false
     },
     {
-      "visitor": "Toronto Raptors",
-      "home": "Orlando Magic",
+      "visitor": "Charlotte Hornets",
+      "home": "Miami Heat",
       "visitor_score": null,
       "home_score": null,
-      "time": "12/26 - 7:00 PM EST",
-      "visitor_friend": "JJ",
+      "time": "12/27 - 6:00 PM EST",
+      "visitor_friend": "Andy",
       "home_friend": "Chris",
       "is_final": false
     },
     {
-      "visitor": "Detroit Pistons",
-      "home": "Chicago Bulls",
+      "visitor": "Brooklyn Nets",
+      "home": "New York Knicks",
       "visitor_score": null,
       "home_score": null,
-      "time": "12/26 - 8:00 PM EST",
-      "visitor_friend": "Adam",
-      "home_friend": "JJ",
+      "time": "12/27 - 6:00 PM EST",
+      "visitor_friend": "Undrafted",
+      "home_friend": "Chris",
       "is_final": false
     },
     {
-      "visitor": "Phoenix Suns",
-      "home": "Dallas Mavericks",
+      "visitor": "Milwaukee Bucks",
+      "home": "Orlando Magic",
       "visitor_score": null,
       "home_score": null,
-      "time": "12/26 - 8:00 PM EST",
-      "visitor_friend": "JJ",
+      "time": "12/27 - 6:00 PM EST",
+      "visitor_friend": "Nick",
+      "home_friend": "Chris",
+      "is_final": false
+    },
+    {
+      "visitor": "Utah Jazz",
+      "home": "Sacramento Kings",
+      "visitor_score": null,
+      "home_score": null,
+      "time": "12/27 - 6:00 PM EST",
+      "visitor_friend": "Nate",
+      "home_friend": "Undrafted",
+      "is_final": false
+    },
+    {
+      "visitor": "Portland Trail Blazers",
+      "home": "Detroit Pistons",
+      "visitor_score": null,
+      "home_score": null,
+      "time": "12/27 - 7:00 PM EST",
+      "visitor_friend": "Duke",
       "home_friend": "Adam",
       "is_final": false
     },
     {
-      "visitor": "Memphis Grizzlies",
+      "visitor": "Atlanta Hawks",
+      "home": "San Antonio Spurs",
+      "visitor_score": null,
+      "home_score": null,
+      "time": "12/27 - 7:00 PM EST",
+      "visitor_friend": "Nick",
+      "home_friend": "Andy",
+      "is_final": false
+    },
+    {
+      "visitor": "Indiana Pacers",
+      "home": "Denver Nuggets",
+      "visitor_score": null,
+      "home_score": null,
+      "time": "12/27 - 8:00 PM EST",
+      "visitor_friend": "Nick",
+      "home_friend": "Adam",
+      "is_final": false
+    },
+    {
+      "visitor": "Minnesota Timberwolves",
+      "home": "Golden State Warriors",
+      "visitor_score": null,
+      "home_score": null,
+      "time": "12/27 - 8:30 PM EST",
+      "visitor_friend": "JJ",
+      "home_friend": "Nate",
+      "is_final": false
+    },
+    {
+      "visitor": "Philadelphia 76ers",
       "home": "LA Clippers",
       "visitor_score": null,
       "home_score": null,
-      "time": "12/26 - 10:30 PM EST",
+      "time": "12/27 - 9:00 PM EST",
+      "visitor_friend": "Nate",
+      "home_friend": "Andy",
+      "is_final": false
+    },
+    {
+      "visitor": "Memphis Grizzlies",
+      "home": "Los Angeles Lakers",
+      "visitor_score": null,
+      "home_score": null,
+      "time": "12/27 - 9:00 PM EST",
       "visitor_friend": "Duke",
       "home_friend": "Andy",
       "is_final": false
@@ -2527,59 +2599,89 @@
   ],
   "yesterdays_games": [
     {
-      "visitor": "San Antonio Spurs",
-      "home": "New York Knicks",
-      "visitor_score": 93,
-      "home_score": 91,
+      "visitor": "Portland Trail Blazers",
+      "home": "Washington Wizards",
+      "visitor_score": 113,
+      "home_score": 123,
+      "time": "Final",
+      "visitor_friend": "Duke",
+      "home_friend": "Adam",
+      "is_final": true
+    },
+    {
+      "visitor": "Charlotte Hornets",
+      "home": "Atlanta Hawks",
+      "visitor_score": 111,
+      "home_score": 107,
       "time": "Final",
       "visitor_friend": "Andy",
+      "home_friend": "Nick",
+      "is_final": true
+    },
+    {
+      "visitor": "Indiana Pacers",
+      "home": "Utah Jazz",
+      "visitor_score": 118,
+      "home_score": 114,
+      "time": "Final",
+      "visitor_friend": "Nick",
+      "home_friend": "Nate",
+      "is_final": true
+    },
+    {
+      "visitor": "New Orleans Pelicans",
+      "home": "Brooklyn Nets",
+      "visitor_score": 110,
+      "home_score": 113,
+      "time": "Final",
+      "visitor_friend": "Chris",
+      "home_friend": "Undrafted",
+      "is_final": true
+    },
+    {
+      "visitor": "Toronto Raptors",
+      "home": "Orlando Magic",
+      "visitor_score": 84,
+      "home_score": 94,
+      "time": "Final",
+      "visitor_friend": "JJ",
       "home_friend": "Chris",
       "is_final": true
     },
     {
-      "visitor": "Miami Heat",
-      "home": "Boston Celtics",
-      "visitor_score": 85,
-      "home_score": 131,
+      "visitor": "Detroit Pistons",
+      "home": "Chicago Bulls",
+      "visitor_score": 115,
+      "home_score": 106,
       "time": "Final",
-      "visitor_friend": "Chris",
-      "home_friend": "Duke",
-      "is_final": true
-    },
-    {
-      "visitor": "Philadelphia 76ers",
-      "home": "Los Angeles Lakers",
-      "visitor_score": 126,
-      "home_score": 104,
-      "time": "Final",
-      "visitor_friend": "Nate",
-      "home_friend": "Andy",
-      "is_final": true
-    },
-    {
-      "visitor": "Oklahoma City Thunder",
-      "home": "Minnesota Timberwolves",
-      "visitor_score": 114,
-      "home_score": 107,
-      "time": "Final",
-      "visitor_friend": "Nick",
+      "visitor_friend": "Adam",
       "home_friend": "JJ",
       "is_final": true
     },
     {
-      "visitor": "Denver Nuggets",
-      "home": "Golden State Warriors",
-      "visitor_score": 116,
-      "home_score": 108,
+      "visitor": "Phoenix Suns",
+      "home": "Dallas Mavericks",
+      "visitor_score": 109,
+      "home_score": 117,
       "time": "Final",
-      "visitor_friend": "Adam",
-      "home_friend": "Nate",
+      "visitor_friend": "JJ",
+      "home_friend": "Adam",
+      "is_final": true
+    },
+    {
+      "visitor": "Memphis Grizzlies",
+      "home": "LA Clippers",
+      "visitor_score": 122,
+      "home_score": 100,
+      "time": "Final",
+      "visitor_friend": "Duke",
+      "home_friend": "Andy",
       "is_final": true
     }
   ],
   "team_records": {
     "Detroit Pistons": {
-      "wins": 17,
+      "wins": 18,
       "losses": 13,
       "history": [
         {
@@ -2761,6 +2863,12 @@
           "wins": 17,
           "losses": 13,
           "win_pct": 0.5666666666666667
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 18,
+          "losses": 13,
+          "win_pct": 0.5806451612903226
         }
       ]
     },
@@ -3749,7 +3857,7 @@
       ]
     },
     "Orlando Magic": {
-      "wins": 15,
+      "wins": 16,
       "losses": 14,
       "history": [
         {
@@ -3925,12 +4033,18 @@
           "wins": 15,
           "losses": 14,
           "win_pct": 0.5172413793103449
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 16,
+          "losses": 14,
+          "win_pct": 0.5333333333333333
         }
       ]
     },
     "Atlanta Hawks": {
       "wins": 18,
-      "losses": 11,
+      "losses": 12,
       "history": [
         {
           "date": "2026-10-21",
@@ -4105,11 +4219,17 @@
           "wins": 18,
           "losses": 11,
           "win_pct": 0.6206896551724138
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 18,
+          "losses": 12,
+          "win_pct": 0.6
         }
       ]
     },
     "Washington Wizards": {
-      "wins": 11,
+      "wins": 12,
       "losses": 20,
       "history": [
         {
@@ -4297,6 +4417,12 @@
           "wins": 11,
           "losses": 20,
           "win_pct": 0.3548387096774194
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 12,
+          "losses": 20,
+          "win_pct": 0.375
         }
       ]
     },
@@ -4889,7 +5015,7 @@
       ]
     },
     "Brooklyn Nets": {
-      "wins": 11,
+      "wins": 12,
       "losses": 19,
       "history": [
         {
@@ -5071,11 +5197,17 @@
           "wins": 11,
           "losses": 19,
           "win_pct": 0.36666666666666664
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 12,
+          "losses": 19,
+          "win_pct": 0.3870967741935484
         }
       ]
     },
     "Charlotte Hornets": {
-      "wins": 11,
+      "wins": 12,
       "losses": 18,
       "history": [
         {
@@ -5251,12 +5383,18 @@
           "wins": 11,
           "losses": 18,
           "win_pct": 0.3793103448275862
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 12,
+          "losses": 18,
+          "win_pct": 0.4
         }
       ]
     },
     "Toronto Raptors": {
       "wins": 12,
-      "losses": 18,
+      "losses": 19,
       "history": [
         {
           "date": "2026-10-21",
@@ -5437,12 +5575,18 @@
           "wins": 12,
           "losses": 18,
           "win_pct": 0.4
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 12,
+          "losses": 19,
+          "win_pct": 0.3870967741935484
         }
       ]
     },
     "Chicago Bulls": {
       "wins": 13,
-      "losses": 17,
+      "losses": 18,
       "history": [
         {
           "date": "2026-10-21",
@@ -5623,11 +5767,17 @@
           "wins": 13,
           "losses": 17,
           "win_pct": 0.43333333333333335
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 13,
+          "losses": 18,
+          "win_pct": 0.41935483870967744
         }
       ]
     },
     "Memphis Grizzlies": {
-      "wins": 21,
+      "wins": 22,
       "losses": 11,
       "history": [
         {
@@ -5821,12 +5971,18 @@
           "wins": 21,
           "losses": 11,
           "win_pct": 0.65625
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 22,
+          "losses": 11,
+          "win_pct": 0.6666666666666666
         }
       ]
     },
     "Utah Jazz": {
       "wins": 8,
-      "losses": 23,
+      "losses": 24,
       "history": [
         {
           "date": "2026-10-21",
@@ -6013,12 +6169,18 @@
           "wins": 8,
           "losses": 23,
           "win_pct": 0.25806451612903225
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 8,
+          "losses": 24,
+          "win_pct": 0.25
         }
       ]
     },
     "New Orleans Pelicans": {
       "wins": 8,
-      "losses": 24,
+      "losses": 25,
       "history": [
         {
           "date": "2026-10-21",
@@ -6211,11 +6373,17 @@
           "wins": 8,
           "losses": 24,
           "win_pct": 0.25
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 8,
+          "losses": 25,
+          "win_pct": 0.24242424242424243
         }
       ]
     },
     "Indiana Pacers": {
-      "wins": 13,
+      "wins": 14,
       "losses": 17,
       "history": [
         {
@@ -6397,6 +6565,12 @@
           "wins": 13,
           "losses": 17,
           "win_pct": 0.43333333333333335
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 14,
+          "losses": 17,
+          "win_pct": 0.45161290322580644
         }
       ]
     },
@@ -6587,7 +6761,7 @@
       ]
     },
     "Dallas Mavericks": {
-      "wins": 18,
+      "wins": 19,
       "losses": 11,
       "history": [
         {
@@ -6763,6 +6937,12 @@
           "wins": 18,
           "losses": 11,
           "win_pct": 0.6206896551724138
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 19,
+          "losses": 11,
+          "win_pct": 0.6333333333333333
         }
       ]
     },
@@ -7152,7 +7332,7 @@
     },
     "Portland Trail Blazers": {
       "wins": 17,
-      "losses": 13,
+      "losses": 14,
       "history": [
         {
           "date": "2026-10-21",
@@ -7333,12 +7513,18 @@
           "wins": 17,
           "losses": 13,
           "win_pct": 0.5666666666666667
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 17,
+          "losses": 14,
+          "win_pct": 0.5483870967741935
         }
       ]
     },
     "Phoenix Suns": {
       "wins": 15,
-      "losses": 15,
+      "losses": 16,
       "history": [
         {
           "date": "2026-10-21",
@@ -7519,12 +7705,18 @@
           "wins": 15,
           "losses": 15,
           "win_pct": 0.5
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 15,
+          "losses": 16,
+          "win_pct": 0.4838709677419355
         }
       ]
     },
     "LA Clippers": {
       "wins": 6,
-      "losses": 23,
+      "losses": 24,
       "history": [
         {
           "date": "2026-10-21",
@@ -7699,6 +7891,12 @@
           "wins": 6,
           "losses": 23,
           "win_pct": 0.20689655172413793
+        },
+        {
+          "date": "2026-12-26",
+          "wins": 6,
+          "losses": 24,
+          "win_pct": 0.2
         }
       ]
     },
@@ -8318,7 +8516,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
   ],
   "full_season_schedule": [
     {
@@ -14477,5 +14676,5 @@
       "away": "Portland Trail Blazers"
     }
   ],
-  "schedule_fetched": "2026-12-20"
+  "schedule_fetched": "2026-12-27"
 }
